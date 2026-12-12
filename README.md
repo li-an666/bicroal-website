@@ -6,6 +6,7 @@
 <h1 align="center">The physical infrastructure</h1>
 <p align="center"><strong>for AI-driven biology</strong></p>
 <p align="center"><a href="https://li-an666.github.io/bicroal-website/"><strong>Explore the BICROAL website</strong></a></p>
+<p align="center"><a href="BICROAL-Poster-Editorial.png">View the BICROAL poster</a></p>
 
 <table>
   <tr>
